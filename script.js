@@ -4,38 +4,48 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  /* ---------- Old links (e.g. in social bios) to sections now on services.html ---------- */
+  if (['#leistungen', '#presets', '#kontakt'].includes(location.hash) && !document.querySelector(location.hash)) {
+    location.replace('services.html' + location.hash);
+    return;
+  }
+
   /* ---------- i18n: English default, German toggle ----------
      English lives inline in the HTML (captured on load); only German
      is defined here. Choice is remembered in localStorage. */
   const TRANSLATIONS_DE = {
     skip: 'Zum Inhalt springen',
-    nav_services: 'Leistungen',
+    nav_portfolio: 'Portfolio',
+    nav_about: 'Über mich',
+    nav_services: 'Angebote',
     nav_presets: 'Football Presets',
     nav_gallery: 'Galerie',
     nav_contact: 'Kontakt',
     hero_eyebrow: 'Basel · Sportfotografie &amp; Design',
     hero_title: 'Der Moment,<br><span class="hero-title-outline">bevor er</span><br>Geschichte wird.',
-    hero_sub: 'Ich halte fest, was den Bruchteil einer Sekunde zählt, auf dem Platz, im Käfig, im Schnitt. Sportfotografie, Matchday-Design und fertige Presets für deinen eigenen Look.',
+    hero_sub: 'Ich halte fest, was den Bruchteil einer Sekunde zählt, auf dem Platz, im Käfig, im Schnitt. Sportfotografie, Poster-Design und fertige Presets für deinen eigenen Look.',
     hero_btn1: 'Leistungen ansehen',
     hero_btn2: 'Football Presets · CHF 29.90',
     m_football: 'FUSSBALL',
+    offer_title: 'Angebote &amp; Presets',
+    offer_text: 'Fotografie, Design und Video für dein Team, dein Gym oder dein Event.',
     svc_eyebrow: '01 Leistungen',
     svc_title: 'Was ich für dich festhalte',
     card1_h3: 'Sportfotografie<br>Fussball',
     card1_price: 'ab CHF 25 / Spieler',
     card2_h3: 'MMA<br>Fotografie',
-    card2_price: 'CHF 450 / Event',
-    card3_h3: 'Matchday<br>Design',
+    card2_price: 'CHF 550 / Event',
+    card3_h3: 'Poster<br>Design',
     card3_price: 'CHF 45 / Poster',
     card4_h3: 'Video',
     card4_price: 'Individuelle Anfrage',
-    about_eyebrow: '02 Über mich',
+    about_eyebrow: '01 Über mich',
     about_title: 'Hinter der Linse.',
-    about_p1: 'Seit August 2025 bin ich mit der Kamera am Spielfeldrand und im Käfig unterwegs. Angefangen hat alles durch einen glücklichen Zufall über Radio Rotblau, für die ich inzwischen den Fussball fotografiere: FC Basel und die Schweizer Nationalmannschaft. Ausserdem habe ich an Events der Swiss MMA Championship (SMMAC) fotografiert.',
-    about_logo1: 'FC Basel',
-    about_logo2: 'Schweizer Nationalmannschaft',
-    about_logo3: 'SMMAC',
-    pre_eyebrow: '03 Lightroom Presets',
+    about_p1: 'Seit August 2025 bin ich mit der Kamera am Spielfeldrand und im Käfig unterwegs. Ich arbeite als Sport- und Eventfotograf in Basel, mit Fokus auf Fussball, Kampfsport und Sportdesign. Mein Ding ist das Fotografieren unter Flutlicht- und Eventbedingungen, wo Timing und Licht über alles entscheiden.',
+    about_logo1: 'Fussball',
+    about_logo2: 'Kampfsport',
+    about_logo3: 'Poster Design',
+    pre_eyebrow: '02 Lightroom Presets',
     pre_title: 'Football<br>Presets',
     pre_desc: 'Die vier Farbprofile, die ich selbst bei jedem Spieltag einsetze, abgestimmt auf Flutlicht und dunklere Lichtverhältnisse. Satte Grüntöne für den Rasen, sauberes, kontrastreiches Flutlicht, true-to-life Trikotfarben. Einmal kaufen, für immer dein eigener Look, egal ob Smartphone-Klick oder Vollformat.',
     pre_f1: '4 Lightroom-Presets (Desktop &amp; Mobile)',
@@ -44,11 +54,12 @@ document.addEventListener('DOMContentLoaded', () => {
     pre_f4: 'Anleitung zur Installation inklusive',
     pre_note: 'Einmalig · Sofort-Download',
     pre_btn: 'Jetzt sichern',
-    gal_eyebrow: '04 Galerie',
+    gal_eyebrow: '02 Galerie',
     gal_title: 'Ausgewählte Aufnahmen',
     gal_f_all: 'Alle',
     gal_f_football: 'Fussball',
-    con_eyebrow: '05 Kontakt',
+    gal_note: 'Die Fussball-Matchbilder auf dieser Seite sind im Rahmen redaktioneller Akkreditierungen entstanden. Sie stehen nicht zum Verkauf und werden nicht für kommerzielle Zwecke lizenziert. Mehr im <a href="press.html">Presse-Archiv</a>.',
+    con_eyebrow: '03 Kontakt',
     con_title: 'Lust auf Bilder,<br>die hängen bleiben?',
     con_desc: 'Schreib mir kurz, worum es geht: Matchday, Einzelshooting, Event oder Design. Ich melde mich innert 24h zurück.',
     form_name: 'Name',
@@ -62,11 +73,12 @@ document.addEventListener('DOMContentLoaded', () => {
     form_fb_msg: 'Nachricht kopieren',
     opt1: 'Sportfotografie Fussball',
     opt2: 'MMA Fotografie',
-    opt3: 'Matchday Design',
+    opt3: 'Poster Design',
     opt4: 'Video',
     opt5: 'Football Presets',
     opt6: 'Etwas anderes',
     footer_copy: '© 2026 KIIFRAMES · Basel, Schweiz',
+    footer_press: 'Presse / Editorial',
     footer_imprint: 'Impressum',
     footer_privacy: 'Datenschutz',
     mf_title: 'Sportfotografie Fussball',
@@ -77,16 +89,16 @@ document.addEventListener('DOMContentLoaded', () => {
     mf_li3: 'Lieferung digital innert wenigen Tagen',
     mf_li4: 'Einsatz innerhalb BL/BS inklusive, ausserhalb gegen Aufpreis (Anfahrt)',
     mm_title: 'MMA Fotografie',
-    mm_price: 'CHF 450 pro Event',
+    mm_price: 'CHF 550 pro Event',
     mm_text: 'Cage-Action lebt von Timing und Licht, genau da setze ich an. Ich begleite dein Event oder dein Gym und liefere dir die intensivsten Momente des Abends, von Walkout bis Siegerpose.',
     mm_li1: 'Tagespauschale, unabhängig von der Kämpferzahl',
     mm_li2: 'Deckt Walkouts, Kämpfe und Siegerfeiern ab',
     mm_li3: 'Bearbeitete Auswahl als digitale Galerie',
     mm_li4: 'Einsatz innerhalb BS/BL inklusive, bei weiteren Strecken ausserhalb gegen Aufpreis (Anfahrt)',
-    md_title: 'Matchday Design',
+    md_title: 'Poster Design',
     md_price: 'CHF 45 pro Poster',
-    md_text: 'Ein starkes Matchday-Poster macht aus einem guten Foto einen Aushängeposten für Social Media. Ich gestalte dir Pro-Matchday-Poster oder andere individuelle Designs rund um euer Spiel.',
-    md_li1: 'Matchday-Poster im Vereins- oder Eventlook',
+    md_text: 'Ein starkes Poster macht aus einem guten Foto ein Aushängeschild für Social Media. Ich gestalte dir Poster und andere individuelle Designs für dein Spiel, deinen Kampf oder dein Event.',
+    md_li1: 'Poster im Look deines Teams, Gyms oder Events',
     md_li2: 'Sonstige Designs auf Anfrage (Story-Templates, Ankündigungen)',
     md_li3: 'CHF 45 pro Poster',
     md_li4: 'Lieferung als druckfertige Datei',
@@ -99,12 +111,12 @@ document.addEventListener('DOMContentLoaded', () => {
     mp_h3: 'Presets sichern',
     mp_text: 'Weiter zum sicheren Checkout (Kartenzahlung über Lemon Squeezy). Sobald deine Zahlung durch ist, kannst du alle 4 Football Presets samt Installations-Guide sofort herunterladen.'
   };
-  const TITLE_DE = 'KIIFRAMES · Sportfotografie & Design aus Basel';
 
   const i18nEls = document.querySelectorAll('[data-i18n]');
   const originalEN = new Map();
   i18nEls.forEach(el => originalEN.set(el, el.innerHTML));
   const titleEN = document.title;
+  const titleDE = document.querySelector('title').dataset.titleDe || titleEN;
   const langButtons = document.querySelectorAll('.lang-opt');
 
   function applyLang(lang) {
@@ -114,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
       el.innerHTML = de ? (TRANSLATIONS_DE[key] != null ? TRANSLATIONS_DE[key] : originalEN.get(el)) : originalEN.get(el);
     });
     document.documentElement.lang = lang;
-    document.title = de ? TITLE_DE : titleEN;
+    document.title = de ? titleDE : titleEN;
     langButtons.forEach(b => {
       const active = b.dataset.lang === lang;
       b.classList.toggle('is-active', active);
@@ -292,8 +304,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Gallery category filter (All / Football / MMA / Video) ---------- */
   const galleryFilters = document.querySelectorAll('.gallery-filter');
+  const galleryNote = document.querySelector('.gallery-note');
   galleryFilters.forEach(btn => btn.addEventListener('click', () => {
     const cat = btn.dataset.filter;
+    // The editorial note only concerns the football photos
+    if (galleryNote) galleryNote.hidden = cat !== 'all' && cat !== 'football';
     galleryFilters.forEach(b => {
       const on = b === btn;
       b.classList.toggle('is-active', on);

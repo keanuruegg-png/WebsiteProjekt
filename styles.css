@@ -635,6 +635,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   transform: scale(1.16);
   filter: contrast(1.05);
 }
+/* Poster: zoomed in so its printed title doesn't collide with the card text */
+.service-card-media--poster img { transform: scale(1.3); transform-origin: 50% 20%; }
+.service-card:hover .service-card-media--poster img { transform: scale(1.38); }
 .service-card-glass {
   position: absolute;
   inset: 0;
@@ -905,6 +908,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   font-weight: 500;
 }
 .about-logos span:nth-child(even) { color: var(--color-accent); }
+.about-services-btn { margin-top: 32px; }
 @media (max-width: 860px) {
   .about-inner { grid-template-columns: 1fr; gap: 36px; }
   .about-media { max-width: 340px; margin: 0 auto; }
@@ -1497,4 +1501,38 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   text-align: center;
   font-size: 13px;
   color: var(--color-ink-soft);
+}
+
+/* ============================================
+   Services page head + editorial note on the portfolio page
+   ============================================ */
+.page-head {
+  padding: 170px 32px 72px;
+  color: #fff;
+  background:
+    radial-gradient(60% 90% at 20% 20%, rgba(37,99,235,0.28), transparent 70%),
+    radial-gradient(55% 90% at 85% 80%, rgba(215,38,61,0.24), transparent 70%),
+    #0B0B0F;
+}
+.page-head-inner { max-width: 1240px; margin: 0 auto; }
+.page-head-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(36px, 7vw, 76px);
+  line-height: 1.02;
+}
+.page-head-text { margin-top: 18px; max-width: 520px; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.78); }
+
+.gallery-note {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 28px 32px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+.gallery-note a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) {
+  .page-head { padding: 130px 24px 56px; }
+  .gallery-note { padding-left: 24px; padding-right: 24px; }
 }
