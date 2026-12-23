@@ -19,11 +19,10 @@
   border-radius: 12px;
 }
 
-.press-grid { max-width: 1200px; margin: 0 auto; padding: 36px 24px 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 16px; }
+.press-grid { max-width: 1200px; margin: 0 auto; padding: 36px 24px 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .press-grid figure { margin: 0; }
 .press-open { display: block; width: 100%; padding: 0; border: 0; border-radius: 14px; overflow: hidden; background: var(--color-ink); cursor: zoom-in; }
 .press-open img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
-.press-grid figcaption { margin-top: 10px; font-size: 13px; line-height: 1.4; color: var(--color-ink-soft); }
 
 .press-foot { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; text-align: center; font-size: 14px; line-height: 1.6; color: var(--color-ink-soft); }
 .press-foot a { color: var(--color-ink); }

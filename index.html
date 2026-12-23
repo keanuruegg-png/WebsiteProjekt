@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'">
-<title>KIIFRAMES · Sports Photography & Design from Basel</title>
+<title data-title-de="KIIFRAMES · Sportfotografie Portfolio aus Basel">KIIFRAMES · Sports Photography Portfolio from Basel</title>
 
 <!-- ===== SEO ===== -->
-<meta name="description" content="Sports photography, matchday design and football presets from Basel. Football, MMA and video. The moment before it becomes history.">
+<meta name="description" content="Sports photography portfolio from Basel. Football, MMA and video. The moment before it becomes history.">
 <meta name="author" content="KIIFRAMES">
 <meta name="theme-color" content="#14141A">
 <link rel="canonical" href="https://kiiframes.ch/">
@@ -17,16 +17,16 @@
 <meta property="og:locale" content="en">
 <meta property="og:locale:alternate" content="de_CH">
 <meta property="og:site_name" content="KIIFRAMES">
-<meta property="og:title" content="KIIFRAMES · Sports Photography & Design from Basel">
-<meta property="og:description" content="Sports photography, matchday design and football presets. Football, MMA and video from Basel.">
+<meta property="og:title" content="KIIFRAMES · Sports Photography Portfolio from Basel">
+<meta property="og:description" content="Sports photography portfolio from Basel. Football, MMA and video.">
 <meta property="og:url" content="https://kiiframes.ch/">
 <meta property="og:image" content="https://kiiframes.ch/images/mma-cage-walkout-flare.jpg">
 <meta property="og:image:alt" content="KIIFRAMES sports and event photography">
 
 <!-- ===== Twitter Card ===== -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KIIFRAMES · Sports Photography & Design from Basel">
-<meta name="twitter:description" content="Sports photography, matchday design and football presets. Football, MMA and video from Basel.">
+<meta name="twitter:title" content="KIIFRAMES · Sports Photography Portfolio from Basel">
+<meta name="twitter:description" content="Sports photography portfolio from Basel. Football, MMA and video.">
 <meta name="twitter:image" content="https://kiiframes.ch/images/mma-cage-walkout-flare.jpg">
 
 <!-- ===== Favicon ===== -->
@@ -35,31 +35,23 @@
 <!-- ===== Fonts ===== -->
 <link rel="stylesheet" href="fonts.css?v=1">
 
-<link rel="preload" as="image" href="images/placeholder-football-01.jpg" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="preload" as="image" href="images/basel-celly-scream.jpg" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=18">
 
 <!-- ===== Structured Data ===== -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": "WebSite",
   "name": "KIIFRAMES",
-  "description": "Sports photography, matchday design and football presets from Basel.",
-  "image": "https://kiiframes.ch/images/mma-cage-walkout-flare.jpg",
-  "url": "https://kiiframes.ch/",
-  "email": "info@kiiframes.ch",
-  "areaServed": "Basel, Switzerland",
-  "address": { "@type": "PostalAddress", "addressLocality": "Basel", "addressCountry": "CH" },
-  "sameAs": [
-    "https://www.instagram.com/kiiframes",
-    "https://www.tiktok.com/@kiiiframess"
-  ]
+  "description": "Sports photography portfolio from Basel.",
+  "url": "https://kiiframes.ch/"
 }
 </script>
 </head>
 <body>
 
-<a href="#leistungen" class="skip-link" data-i18n="skip">Skip to content</a>
+<a href="#galerie" class="skip-link" data-i18n="skip">Skip to content</a>
 
 <div class="grain-overlay" aria-hidden="true"></div>
 <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
@@ -69,9 +61,9 @@
   <div class="navbar-inner">
     <a href="#top" class="logo" aria-label="KIIFRAMES home">KII<span class="logo-accent">FRAMES</span></a>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="#leistungen" data-i18n="nav_services">Services</a>
-      <a href="#presets" data-i18n="nav_presets">Football Presets</a>
+      <a href="#about" data-i18n="nav_about">About</a>
       <a href="#galerie" data-i18n="nav_gallery">Gallery</a>
+      <a href="services.html" data-i18n="nav_services">Services</a>
       <div class="lang-switch" role="group" aria-label="Language / Sprache">
         <button type="button" class="lang-opt" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" class="lang-opt" data-lang="de" aria-pressed="false">DE</button>
@@ -84,7 +76,6 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16.6 5.82s.51 .5 1.08 .94c1.07 .82 2.4 1.24 3.32 1.24v3.4c-1.13 0-2.32-.4-3.32-1.07v6.18c0 2.62-2.13 4.49-4.6 4.49-1.06 0-2.04-.36-2.83-.97-1.21-.93-1.99-2.4-1.99-4.02 0-2.62 2.13-4.74 4.75-4.74 .26 0 .52.02.76.07v3.5a1.7 1.7 0 0 0-.76-.18 1.95 1.95 0 1 0 1.95 1.95V2h3.32c0 .51.1 1.27.32 1.94.18.55.45 1.06.83 1.5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
         </a>
       </span>
-      <a href="#kontakt" class="nav-cta" data-i18n="nav_contact">Contact</a>
     </nav>
     <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
@@ -94,10 +85,9 @@
 
 <!-- ===== MOBILE MENU ===== -->
 <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
-  <a href="#leistungen" data-i18n="nav_services">Services</a>
-  <a href="#presets" data-i18n="nav_presets">Football Presets</a>
+  <a href="#about" data-i18n="nav_about">About</a>
   <a href="#galerie" data-i18n="nav_gallery">Gallery</a>
-  <a href="#kontakt" data-i18n="nav_contact">Contact</a>
+  <a href="services.html" data-i18n="nav_services">Services</a>
   <div class="lang-switch" role="group" aria-label="Language / Sprache">
     <button type="button" class="lang-opt" data-lang="en" aria-pressed="true">EN</button>
     <button type="button" class="lang-opt" data-lang="de" aria-pressed="false">DE</button>
@@ -116,16 +106,16 @@
 <section class="hero" id="top">
   <div class="hero-marquee" aria-hidden="true">
     <div class="marquee-row marquee-left">
-      <img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"><img src="images/mma-faceoff-red-blue.jpg" alt="" decoding="async"><img src="images/mma-hand-raised-winner.jpg" alt="" decoding="async"><img src="images/placeholder-design-01.jpg" alt="" decoding="async"><img src="images/mma-crouch-red-flare.jpg" alt="" decoding="async"><img src="images/koindredi-walkout.jpg" alt="" decoding="async"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"><img src="images/mma-faceoff-red-blue.jpg" alt="" decoding="async"><img src="images/mma-hand-raised-winner.jpg" alt="" decoding="async"><img src="images/placeholder-design-01.jpg" alt="" decoding="async"><img src="images/mma-crouch-red-flare.jpg" alt="" decoding="async"><img src="images/koindredi-walkout.jpg" alt="" decoding="async">
+      <img src="images/basel-celly-scream.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"><img src="images/goal-strike.jpg" alt="" decoding="async"><img src="images/mma-faceoff-red-blue.jpg" alt="" decoding="async"><img src="images/nati-shirt-celebration.jpg" alt="" decoding="async"><img src="images/mma-hand-raised-winner.jpg" alt="" decoding="async"><img src="images/duel-thun.jpg" alt="" decoding="async"><img src="images/basel-celly-scream.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"><img src="images/goal-strike.jpg" alt="" decoding="async"><img src="images/mma-faceoff-red-blue.jpg" alt="" decoding="async"><img src="images/nati-shirt-celebration.jpg" alt="" decoding="async"><img src="images/mma-hand-raised-winner.jpg" alt="" decoding="async"><img src="images/duel-thun.jpg" alt="" decoding="async">
     </div>
     <div class="marquee-row marquee-right">
-      <img src="images/mma-bw-kick-flare.jpg" alt="" decoding="async"><img src="images/player-grass-closeup.jpg" alt="" decoding="async"><img src="images/mma-faceoff-stare.jpg" alt="" decoding="async"><img src="images/mma-rear-naked-choke.jpg" alt="" decoding="async"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-crouch-red-flare.jpg" alt="" decoding="async"><img src="images/mma-cage-walkout-flare.jpg" alt="" decoding="async"><img src="images/mma-bw-kick-flare.jpg" alt="" decoding="async"><img src="images/player-grass-closeup.jpg" alt="" decoding="async"><img src="images/mma-faceoff-stare.jpg" alt="" decoding="async"><img src="images/mma-rear-naked-choke.jpg" alt="" decoding="async"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-crouch-red-flare.jpg" alt="" decoding="async"><img src="images/mma-cage-walkout-flare.jpg" alt="" decoding="async">
+      <img src="images/mma-bw-kick-flare.jpg" alt="" decoding="async"><img src="images/duel-young-boys-basel.jpg" alt="" decoding="async"><img src="images/mma-crouch-red-flare.jpg" alt="" decoding="async"><img src="images/goal-celebration-crowd.jpg" alt="" decoding="async"><img src="images/mma-cage-walkout-flare.jpg" alt="" decoding="async"><img src="images/team-huddle.jpg" alt="" decoding="async"><img src="images/mma-faceoff-stare.jpg" alt="" decoding="async"><img src="images/mma-bw-kick-flare.jpg" alt="" decoding="async"><img src="images/duel-young-boys-basel.jpg" alt="" decoding="async"><img src="images/mma-crouch-red-flare.jpg" alt="" decoding="async"><img src="images/goal-celebration-crowd.jpg" alt="" decoding="async"><img src="images/mma-cage-walkout-flare.jpg" alt="" decoding="async"><img src="images/team-huddle.jpg" alt="" decoding="async"><img src="images/mma-faceoff-stare.jpg" alt="" decoding="async">
     </div>
     <div class="marquee-row marquee-left">
-      <img src="images/mma-bw-fighter-portrait.jpg" alt="" decoding="async"><img src="images/koindredi-walkout.jpg" alt="" decoding="async"><img src="images/mma-poster-firstchoicegym.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-faceoff-red-blue.jpg" alt="" decoding="async"><img src="images/placeholder-design-01.jpg" alt="" decoding="async"><img src="images/mma-bw-fighter-portrait.jpg" alt="" decoding="async"><img src="images/koindredi-walkout.jpg" alt="" decoding="async"><img src="images/mma-poster-firstchoicegym.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-faceoff-red-blue.jpg" alt="" decoding="async"><img src="images/placeholder-design-01.jpg" alt="" decoding="async">
+      <img src="images/fcz-profile.jpg" alt="" decoding="async"><img src="images/mma-rear-naked-choke.jpg" alt="" decoding="async"><img src="images/nati-team-photo.jpg" alt="" decoding="async"><img src="images/koindredi-walkout.jpg" alt="" decoding="async"><img src="images/mma-clinch.jpg" alt="" decoding="async"><img src="images/player-grass-closeup.jpg" alt="" decoding="async"><img src="images/mma-scream-red.jpg" alt="" decoding="async"><img src="images/fcz-profile.jpg" alt="" decoding="async"><img src="images/mma-rear-naked-choke.jpg" alt="" decoding="async"><img src="images/nati-team-photo.jpg" alt="" decoding="async"><img src="images/koindredi-walkout.jpg" alt="" decoding="async"><img src="images/mma-clinch.jpg" alt="" decoding="async"><img src="images/player-grass-closeup.jpg" alt="" decoding="async"><img src="images/mma-scream-red.jpg" alt="" decoding="async">
     </div>
     <div class="marquee-row marquee-right">
-      <img src="images/mma-poster-fighter-portrait.jpg" alt="" decoding="async"><img src="images/mma-hand-raised-winner.jpg" alt="" decoding="async"><img src="images/mma-rear-naked-choke.jpg" alt="" decoding="async"><img src="images/mma-cage-walkout-flare.jpg" alt="" decoding="async"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-bw-kick-flare.jpg" alt="" decoding="async"><img src="images/mma-faceoff-stare.jpg" alt="" decoding="async"><img src="images/mma-poster-fighter-portrait.jpg" alt="" decoding="async"><img src="images/mma-hand-raised-winner.jpg" alt="" decoding="async"><img src="images/mma-rear-naked-choke.jpg" alt="" decoding="async"><img src="images/mma-cage-walkout-flare.jpg" alt="" decoding="async"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"><img src="images/mma-bw-kick-flare.jpg" alt="" decoding="async"><img src="images/mma-faceoff-stare.jpg" alt="" decoding="async">
+      <img src="images/mma-poster-fighter-portrait.jpg" alt="" decoding="async"><img src="images/goal-strike.jpg" alt="" decoding="async"><img src="images/mma-bw-fighter-portrait.jpg" alt="" decoding="async"><img src="images/basel-celly-scream.jpg" alt="" decoding="async"><img src="images/mma-poster-firstchoicegym.jpg" alt="" decoding="async"><img src="images/duel-thun.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"><img src="images/mma-poster-fighter-portrait.jpg" alt="" decoding="async"><img src="images/goal-strike.jpg" alt="" decoding="async"><img src="images/mma-bw-fighter-portrait.jpg" alt="" decoding="async"><img src="images/basel-celly-scream.jpg" alt="" decoding="async"><img src="images/mma-poster-firstchoicegym.jpg" alt="" decoding="async"><img src="images/duel-thun.jpg" alt="" decoding="async"><img src="images/mma-cage-scream.jpg" alt="" decoding="async">
     </div>
   </div>
   <div class="hero-topfade" aria-hidden="true"></div>
@@ -143,53 +133,19 @@
 <!-- ===== MARQUEE ===== -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>MATCHDAY DESIGN</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
-    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>MATCHDAY DESIGN</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
-    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>MATCHDAY DESIGN</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
-    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>MATCHDAY DESIGN</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
+    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>EVENTS</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
+    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>EVENTS</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
+    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>EVENTS</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
+    <span class="marquee-set"><span data-i18n="m_football">FOOTBALL</span><span>·</span><span>MMA</span><span>·</span><span>EVENTS</span><span>·</span><span>VIDEO</span><span>·</span><span>BASEL</span><span>·</span></span>
   </div>
 </div>
-
-<!-- ===== SERVICES ===== -->
-<section class="services" id="leistungen" aria-labelledby="services-title">
-  <div class="section-head">
-    <p class="section-eyebrow" data-i18n="svc_eyebrow">01 Services</p>
-    <h2 class="section-title" id="services-title" data-i18n="svc_title">What I capture for you</h2>
-  </div>
-  <div class="services-grid">
-    <button class="service-card" data-modal="modal-fussball" aria-haspopup="dialog">
-      <div class="service-card-media"><img src="images/placeholder-football-01.jpg" alt="Football photography" loading="lazy" decoding="async"></div>
-      <div class="service-card-glass" aria-hidden="true"></div>
-      <div class="service-card-body"><span class="service-card-tag">01</span><h3 data-i18n="card1_h3">Football<br>Photography</h3><p class="service-card-price" data-i18n="card1_price">from CHF 25 / player</p></div>
-      <span class="service-card-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </button>
-    <button class="service-card" data-modal="modal-mma" aria-haspopup="dialog">
-      <div class="service-card-media"><img src="images/mma-cage-scream.jpg" alt="MMA photography" loading="lazy" decoding="async"></div>
-      <div class="service-card-glass" aria-hidden="true"></div>
-      <div class="service-card-body"><span class="service-card-tag">02</span><h3 data-i18n="card2_h3">MMA<br>Photography</h3><p class="service-card-price" data-i18n="card2_price">CHF 450 / event</p></div>
-      <span class="service-card-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </button>
-    <button class="service-card" data-modal="modal-design" aria-haspopup="dialog">
-      <div class="service-card-media"><img src="images/placeholder-design-01.jpg" alt="Matchday design" loading="lazy" decoding="async"></div>
-      <div class="service-card-glass" aria-hidden="true"></div>
-      <div class="service-card-body"><span class="service-card-tag">03</span><h3 data-i18n="card3_h3">Matchday<br>Design</h3><p class="service-card-price" data-i18n="card3_price">CHF 45 / poster</p></div>
-      <span class="service-card-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </button>
-    <button class="service-card" data-modal="modal-video" aria-haspopup="dialog">
-      <div class="service-card-media"><img src="images/video-poster-smmac.jpg" alt="Video production" loading="lazy" decoding="async"></div>
-      <div class="service-card-glass" aria-hidden="true"></div>
-      <div class="service-card-body"><span class="service-card-tag">04</span><h3 data-i18n="card4_h3">Video</h3><p class="service-card-price" data-i18n="card4_price">On request</p></div>
-      <span class="service-card-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </button>
-  </div>
-</section>
 
 <!-- ===== ABOUT ===== -->
 <section class="about" id="about" aria-labelledby="about-title">
   <div class="about-inner">
     <div class="about-media"><img src="images/about-portrait.jpg" alt="KIIFRAMES behind the camera" loading="lazy" decoding="async"></div>
     <div class="about-content">
-      <p class="section-eyebrow" data-i18n="about_eyebrow">02 About</p>
+      <p class="section-eyebrow" data-i18n="about_eyebrow">01 About</p>
       <h2 class="about-title" id="about-title" data-i18n="about_title">Behind the lens.</h2>
       <p class="about-text" data-i18n="about_p1">
         Since August 2025 I've been out at the touchline and the cage with my camera. I work as a sports and
@@ -197,67 +153,9 @@
         under floodlight and live-event conditions, where timing and light decide everything.
       </p>
       <div class="about-logos">
-        <span data-i18n="about_logo1">Football</span><span>·</span><span data-i18n="about_logo2">Combat Sports</span><span>·</span><span data-i18n="about_logo3">Matchday Design</span><span>·</span><span>SMMAC</span>
+        <span data-i18n="about_logo1">Football</span><span>·</span><span data-i18n="about_logo2">Combat Sports</span><span>·</span><span data-i18n="about_logo3">Poster Design</span><span>·</span><span>SMMAC</span>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FOOTBALL PRESETS ===== -->
-<section class="presets" id="presets" aria-labelledby="presets-title">
-  <div class="presets-inner">
-    <div class="presets-visual">
-      <div class="preset-showcase">
-        <figure class="preset-tile">
-          <button class="preset-tile-trigger" data-preset-lightbox-index="0" aria-label="Enlarge preset 01 Blue">
-            <img src="images/placeholder-preset-01.jpg" alt="Preset 01 Blue" loading="lazy" decoding="async">
-            <span class="preset-tile-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="M12 12l4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M8 6v4M6 8h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
-          </button>
-        </figure>
-        <figure class="preset-tile">
-          <button class="preset-tile-trigger" data-preset-lightbox-index="1" aria-label="Enlarge preset 02 Red">
-            <img src="images/placeholder-preset-02.jpg" alt="Preset 02 Red" loading="lazy" decoding="async">
-            <span class="preset-tile-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="M12 12l4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M8 6v4M6 8h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
-          </button>
-        </figure>
-        <figure class="preset-tile">
-          <button class="preset-tile-trigger" data-preset-lightbox-index="2" aria-label="Enlarge preset 03 Signature B&amp;W">
-            <img src="images/placeholder-preset-03.jpg" alt="Preset 03 Signature black and white" loading="lazy" decoding="async">
-            <span class="preset-tile-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="M12 12l4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M8 6v4M6 8h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
-          </button>
-        </figure>
-        <figure class="preset-tile">
-          <button class="preset-tile-trigger" data-preset-lightbox-index="3" aria-label="Enlarge preset 04 T/O Grade">
-            <img src="images/placeholder-preset-04.jpg" alt="Preset 04 T/O Grade" loading="lazy" decoding="async">
-            <span class="preset-tile-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="M12 12l4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M8 6v4M6 8h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
-          </button>
-        </figure>
-      </div>
-    </div>
-    <div class="presets-content">
-      <p class="section-eyebrow" data-i18n="pre_eyebrow">03 Lightroom Presets</p>
-      <h2 class="presets-title" id="presets-title" data-i18n="pre_title">Football<br>Presets</h2>
-      <p class="presets-desc" data-i18n="pre_desc">
-        The four colour profiles I use myself on every matchday, dialled in for floodlit, low-light
-        games. Rich greens for the grass, clean high-contrast floodlight, true-to-life kit colours. Buy
-        once, your own look forever, whether smartphone snap or full-frame.
-      </p>
-      <ul class="presets-features">
-        <li><span class="check" aria-hidden="true">✓</span> <span data-i18n="pre_f1">4 Lightroom presets (desktop &amp; mobile)</span></li>
-        <li><span class="check" aria-hidden="true">✓</span> <span data-i18n="pre_f2">Made for floodlight &amp; low-light matches</span></li>
-        <li><span class="check" aria-hidden="true">✓</span> <span data-i18n="pre_f3">Instant download after purchase</span></li>
-        <li><span class="check" aria-hidden="true">✓</span> <span data-i18n="pre_f4">Installation guide included</span></li>
-      </ul>
-      <div class="presets-purchase">
-        <div class="presets-price">
-          <span class="price-amount">CHF 29.90</span>
-          <span class="price-note" data-i18n="pre_note">One-time · Instant download</span>
-        </div>
-        <button class="btn btn-primary btn-large" id="buyPresetsBtn" aria-haspopup="dialog">
-          <span data-i18n="pre_btn">Get them now</span>
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-      </div>
+      <a href="services.html" class="btn btn-primary btn-large about-services-btn"><span data-i18n="nav_services">Services</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
 </section>
@@ -265,75 +163,38 @@
 <!-- ===== GALLERY ===== -->
 <section class="gallery" id="galerie" aria-labelledby="gallery-title">
   <div class="section-head">
-    <p class="section-eyebrow" data-i18n="gal_eyebrow">04 Gallery</p>
+    <p class="section-eyebrow" data-i18n="gal_eyebrow">02 Gallery</p>
     <h2 class="section-title" id="gallery-title" data-i18n="gal_title">Selected shots</h2>
   </div>
   <div class="gallery-filters" role="group" aria-label="Filter gallery by sport">
     <button class="gallery-filter is-active" data-filter="all" aria-pressed="true" data-i18n="gal_f_all">All</button>
+    <button class="gallery-filter" data-filter="football" aria-pressed="false" data-i18n="gal_f_football">Football</button>
     <button class="gallery-filter" data-filter="mma" aria-pressed="false">MMA</button>
     <button class="gallery-filter" data-filter="video" aria-pressed="false">Video</button>
   </div>
   <div class="gallery-grid">
     <button class="gallery-item gallery-item-video" data-cat="video" data-video="videos/smmac.mp4" aria-label="Play SMMAC video"><img src="images/video-poster-smmac.jpg" alt="SMMAC MMA event video" loading="lazy" decoding="async"><span class="gallery-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
     <button class="gallery-item gallery-item-video" data-cat="video" data-video="videos/release-party.mp4" aria-label="Play release party video"><img src="images/video-poster-release.jpg" alt="Release party video" loading="lazy" decoding="async"><span class="gallery-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="0" aria-label="Enlarge image"><img src="images/mma-faceoff-red-blue.jpg" alt="MMA face-off" loading="lazy" decoding="async"></button>
-    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="1" aria-label="Enlarge image"><img src="images/koindredi-walkout.jpg" alt="MMA fighters grappling in the cage" loading="lazy" decoding="async"></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="2" aria-label="Enlarge image"><img src="images/mma-hand-raised-winner.jpg" alt="MMA victory pose" loading="lazy" decoding="async"></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="3" aria-label="Enlarge image"><img src="images/mma-bw-kick-flare.jpg" alt="MMA kick" loading="lazy" decoding="async"></button>
-    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="4" aria-label="Enlarge image"><img src="images/mma-rear-naked-choke.jpg" alt="MMA submission" loading="lazy" decoding="async"></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="5" aria-label="Enlarge image"><img src="images/mma-poster-firstchoicegym.jpg" alt="FirstChoiceGym fighters poster" loading="lazy" decoding="async"></button>
-    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="6" aria-label="Enlarge image"><img src="images/player-grass-closeup.jpg" alt="MMA fighter walkout in smoke" loading="lazy" decoding="async"></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="7" aria-label="Enlarge image"><img src="images/mma-crouch-red-flare.jpg" alt="MMA fighter crouching" loading="lazy" decoding="async"></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="8" aria-label="Enlarge image"><img src="images/mma-cage-walkout-flare.jpg" alt="MMA walkout with flare" loading="lazy" decoding="async"></button>
-    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="9" aria-label="Enlarge image"><img src="images/mma-poster-fighter-portrait.jpg" alt="MMA fighter portrait design" loading="lazy" decoding="async"></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="10" aria-label="Enlarge image"><img src="images/mma-bw-fighter-portrait.jpg" alt="MMA black and white portrait" loading="lazy" decoding="async"></button>
-    <button class="gallery-item" data-cat="mma" data-lightbox-index="11" aria-label="Enlarge image"><img src="images/mma-faceoff-stare.jpg" alt="MMA stare-down" loading="lazy" decoding="async"></button>
+    <button class="gallery-item gallery-item-tall" data-cat="football" data-lightbox-index="0" aria-label="Enlarge image"><img src="images/basel-celly-scream.jpg" alt="Goal celebration at an international match" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="football" data-lightbox-index="1" aria-label="Enlarge image"><img src="images/nati-team-photo.jpg" alt="Team photo before an international match" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="2" aria-label="Enlarge image"><img src="images/mma-faceoff-red-blue.jpg" alt="MMA face-off" loading="lazy" decoding="async"></button>
+    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="3" aria-label="Enlarge image"><img src="images/koindredi-walkout.jpg" alt="MMA fighters grappling in the cage" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="football" data-lightbox-index="4" aria-label="Enlarge image"><img src="images/duel-young-boys-basel.jpg" alt="Running duel in club football" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="5" aria-label="Enlarge image"><img src="images/mma-hand-raised-winner.jpg" alt="MMA victory pose" loading="lazy" decoding="async"></button>
+    <button class="gallery-item gallery-item-tall" data-cat="football" data-lightbox-index="6" aria-label="Enlarge image"><img src="images/goal-celebration-crowd.jpg" alt="Duel for the ball in club football" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="7" aria-label="Enlarge image"><img src="images/mma-bw-kick-flare.jpg" alt="MMA kick" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="football" data-lightbox-index="8" aria-label="Enlarge image"><img src="images/nati-shirt-celebration.jpg" alt="Player reacting at an international match" loading="lazy" decoding="async"></button>
+    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="9" aria-label="Enlarge image"><img src="images/mma-rear-naked-choke.jpg" alt="MMA submission" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="football" data-lightbox-index="10" aria-label="Enlarge image"><img src="images/fcz-profile.jpg" alt="Player walking towards the stand" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="11" aria-label="Enlarge image"><img src="images/mma-poster-firstchoicegym.jpg" alt="FirstChoiceGym fighters poster" loading="lazy" decoding="async"></button>
+    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="12" aria-label="Enlarge image"><img src="images/player-grass-closeup.jpg" alt="MMA fighter walkout in smoke" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="13" aria-label="Enlarge image"><img src="images/mma-crouch-red-flare.jpg" alt="MMA fighter crouching" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="14" aria-label="Enlarge image"><img src="images/mma-cage-walkout-flare.jpg" alt="MMA walkout with flare" loading="lazy" decoding="async"></button>
+    <button class="gallery-item gallery-item-tall" data-cat="mma" data-lightbox-index="15" aria-label="Enlarge image"><img src="images/mma-poster-fighter-portrait.jpg" alt="MMA fighter portrait design" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="16" aria-label="Enlarge image"><img src="images/mma-bw-fighter-portrait.jpg" alt="MMA black and white portrait" loading="lazy" decoding="async"></button>
+    <button class="gallery-item" data-cat="mma" data-lightbox-index="17" aria-label="Enlarge image"><img src="images/mma-faceoff-stare.jpg" alt="MMA stare-down" loading="lazy" decoding="async"></button>
   </div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<section class="contact" id="kontakt" aria-labelledby="contact-title">
-  <div class="contact-glass-panel">
-    <p class="section-eyebrow" data-i18n="con_eyebrow">05 Contact</p>
-    <h2 class="contact-title" id="contact-title" data-i18n="con_title">Want images<br>that stick?</h2>
-    <p class="contact-desc" data-i18n="con_desc">Tell me briefly what it's about: matchday, single shoot, event or design. I'll get back to you within 24h.</p>
-
-    <form class="contact-form" id="contactForm" novalidate>
-      <div class="form-row">
-        <div class="form-field">
-          <label for="cf-name" data-i18n="form_name">Name</label>
-          <input type="text" id="cf-name" name="name" autocomplete="name" required>
-        </div>
-        <div class="form-field">
-          <label for="cf-topic" data-i18n="form_topic">What's it about?</label>
-          <select id="cf-topic" name="topic">
-            <option data-i18n="opt1">Football photography</option>
-            <option data-i18n="opt2">MMA photography</option>
-            <option data-i18n="opt3">Matchday design</option>
-            <option data-i18n="opt4">Video</option>
-            <option data-i18n="opt5">Football presets</option>
-            <option data-i18n="opt6">Something else</option>
-          </select>
-        </div>
-      </div>
-      <div class="form-field">
-        <label for="cf-msg" data-i18n="form_msg">Message</label>
-        <textarea id="cf-msg" name="message" rows="4" required></textarea>
-      </div>
-      <button type="submit" class="btn btn-primary btn-large">
-        <span data-i18n="btn_send">Send request</span>
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <p class="form-hint" data-i18n="form_hint">Opens your email app with a prefilled message. Prefer direct? <a href="mailto:info@kiiframes.ch">info@kiiframes.ch</a></p>
-      <div class="form-fallback" id="formFallback" hidden>
-        <p class="form-fallback-text" data-i18n="form_fb_text">No mail app opened? Copy your details and send from any account (Gmail, Outlook…):</p>
-        <div class="form-fallback-actions">
-          <button type="button" class="btn btn-ghost btn-copy" data-copy="info@kiiframes.ch"><span data-copy-label data-i18n="form_fb_email">Copy info@kiiframes.ch</span></button>
-          <button type="button" class="btn btn-ghost btn-copy" id="copyMsgBtn"><span data-copy-label data-i18n="form_fb_msg">Copy my message</span></button>
-        </div>
-      </div>
-    </form>
-  </div>
+  <p class="gallery-note" data-i18n="gal_note">The football match photos on this page were taken under editorial accreditations. They are not for sale and not licensed for commercial purposes. More in the <a href="press.html">press archive</a>.</p>
 </section>
 
 <!-- ===== FOOTER ===== -->
@@ -369,104 +230,6 @@
   <div class="lightbox-counter" id="lightboxCounter" aria-live="polite"></div>
 </div>
 
-<!-- ===== MODALS ===== -->
-<div class="modal-overlay" id="modal-fussball" role="dialog" aria-modal="true" aria-labelledby="m-fussball-title">
-  <div class="modal-blur-bg" aria-hidden="true"></div>
-  <div class="modal-panel">
-    <button class="modal-close" data-close aria-label="Close">✕</button>
-    <div class="modal-media"><img src="images/placeholder-football-01.jpg" alt="" decoding="async"></div>
-    <div class="modal-body">
-      <span class="service-card-tag">01</span>
-      <h3 id="m-fussball-title" data-i18n="mf_title">Football Photography</h3>
-      <p class="modal-price" data-i18n="mf_price">CHF 25 per player</p>
-      <p class="modal-text" data-i18n="mf_text">I join your team on matchday and deliver strong, individual shots of every player: action, emotion, portrait moments. Perfect for social media, sponsors or as a memory of the season.</p>
-      <ul class="modal-list">
-        <li data-i18n="mf_li1">At least 5 players from the team need to be interested</li>
-        <li data-i18n="mf_li2">Edited, print-ready images per player</li>
-        <li data-i18n="mf_li3">Digital delivery within a few days</li>
-        <li data-i18n="mf_li4">Travel within BL/BS included, outside on surcharge (travel)</li>
-      </ul>
-      <a href="mailto:info@kiiframes.ch?subject=Enquiry%20Football%20Photography" class="btn btn-primary btn-large"><span data-i18n="btn_send">Send request</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-  </div>
-</div>
-
-<div class="modal-overlay" id="modal-mma" role="dialog" aria-modal="true" aria-labelledby="m-mma-title">
-  <div class="modal-blur-bg" aria-hidden="true"></div>
-  <div class="modal-panel">
-    <button class="modal-close" data-close aria-label="Close">✕</button>
-    <div class="modal-media"><img src="images/mma-cage-scream.jpg" alt="" decoding="async"></div>
-    <div class="modal-body">
-      <span class="service-card-tag">02</span>
-      <h3 id="m-mma-title" data-i18n="mm_title">MMA Photography</h3>
-      <p class="modal-price" data-i18n="mm_price">CHF 450 per event</p>
-      <p class="modal-text" data-i18n="mm_text">Cage action lives on timing and light, that's exactly where I come in. I cover your event or gym and deliver the most intense moments of the night, from walkout to victory pose.</p>
-      <ul class="modal-list">
-        <li data-i18n="mm_li1">Day rate, regardless of the number of fighters</li>
-        <li data-i18n="mm_li2">Covers walkouts, fights and victory celebrations</li>
-        <li data-i18n="mm_li3">Edited selection as a digital gallery</li>
-        <li data-i18n="mm_li4">Use within BS/BL included, longer distances outside on surcharge (travel)</li>
-      </ul>
-      <a href="mailto:info@kiiframes.ch?subject=Enquiry%20MMA%20Photography" class="btn btn-primary btn-large"><span data-i18n="btn_send">Send request</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-  </div>
-</div>
-
-<div class="modal-overlay" id="modal-design" role="dialog" aria-modal="true" aria-labelledby="m-design-title">
-  <div class="modal-blur-bg" aria-hidden="true"></div>
-  <div class="modal-panel">
-    <button class="modal-close" data-close aria-label="Close">✕</button>
-    <div class="modal-media"><img src="images/placeholder-design-01.jpg" alt="" decoding="async"></div>
-    <div class="modal-body">
-      <span class="service-card-tag">03</span>
-      <h3 id="m-design-title" data-i18n="md_title">Matchday Design</h3>
-      <p class="modal-price" data-i18n="md_price">CHF 45 per poster</p>
-      <p class="modal-text" data-i18n="md_text">A strong matchday poster turns a good photo into a showpiece for social media. I design pro matchday posters or other custom designs around your game.</p>
-      <ul class="modal-list">
-        <li data-i18n="md_li1">Matchday poster in club or event look</li>
-        <li data-i18n="md_li2">Other designs on request (story templates, announcements)</li>
-        <li data-i18n="md_li3">CHF 45 per poster</li>
-        <li data-i18n="md_li4">Delivered as a print-ready file</li>
-      </ul>
-      <a href="mailto:info@kiiframes.ch?subject=Enquiry%20Matchday%20Design" class="btn btn-primary btn-large"><span data-i18n="btn_send">Send request</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-  </div>
-</div>
-
-<div class="modal-overlay" id="modal-video" role="dialog" aria-modal="true" aria-labelledby="m-video-title">
-  <div class="modal-blur-bg" aria-hidden="true"></div>
-  <div class="modal-panel">
-    <button class="modal-close" data-close aria-label="Close">✕</button>
-    <div class="modal-media"><img src="images/video-poster-smmac.jpg" alt="" decoding="async"></div>
-    <div class="modal-body">
-      <span class="service-card-tag">04</span>
-      <h3 id="m-video-title" data-i18n="mv_title">Video</h3>
-      <p class="modal-price" data-i18n="mv_price">On request</p>
-      <p class="modal-text" data-i18n="mv_text">Every video job is different, effort, edit and delivery format depend heavily on the project. Tell me briefly what you have in mind, and you'll get a fitting quote.</p>
-      <ul class="modal-list">
-        <li data-i18n="mv_li1">Highlight clips, aftermovies or social content</li>
-        <li data-i18n="mv_li2">Price based on effort, length and editing scope</li>
-        <li data-i18n="mv_li3">Non-binding first enquiry by email</li>
-      </ul>
-      <a href="mailto:info@kiiframes.ch?subject=Enquiry%20Video" class="btn btn-primary btn-large"><span data-i18n="btn_send">Send request</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-  </div>
-</div>
-
-<div class="modal-overlay" id="modal-presets-buy" role="dialog" aria-modal="true" aria-labelledby="m-presets-title">
-  <div class="modal-blur-bg" aria-hidden="true"></div>
-  <div class="modal-panel modal-panel-narrow">
-    <button class="modal-close" data-close aria-label="Close">✕</button>
-    <div class="modal-body modal-body-centered">
-      <span class="service-card-tag">Football Presets</span>
-      <h3 id="m-presets-title" data-i18n="mp_h3">Get your presets</h3>
-      <p class="modal-price">CHF 29.90</p>
-      <p class="modal-text" data-i18n="mp_text">Next stop: a secure checkout (card payment, handled by Lemon Squeezy). The moment your payment goes through, you can download all 4 Football Presets plus the install guide, instantly.</p>
-      <a href="https://kiiframes.lemonsqueezy.com/checkout/buy/02084c9f-2fcd-4712-b14a-61f2d71b6d4f" class="btn btn-primary btn-large"><span data-i18n="btn_order">Continue to checkout</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-  </div>
-</div>
-
-<script src="script.js?v=13"></script>
+<script src="script.js?v=16"></script>
 </body>
 </html>

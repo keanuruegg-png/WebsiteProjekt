@@ -23,6 +23,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const els = document.querySelectorAll('[data-i18n]');
   const originalEN = new Map();
   els.forEach(el => originalEN.set(el, el.innerHTML));
+  const altImgs = document.querySelectorAll('[data-i18n-alt]');
+  const altEN = new Map();
+  altImgs.forEach(img => altEN.set(img, img.alt));
   const langButtons = document.querySelectorAll('.lang-opt');
 
   function applyLang(lang) {
@@ -31,10 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const key = el.dataset.i18n;
       el.innerHTML = de && DE[key] != null ? DE[key] : originalEN.get(el);
     });
-    // The caption doubles as alt text, so it follows the language
-    document.querySelectorAll('.press-grid figure').forEach(fig => {
-      fig.querySelector('img').alt = fig.querySelector('figcaption').textContent;
-    });
+    altImgs.forEach(img => { img.alt = de ? DE[img.dataset.i18nAlt] : altEN.get(img); });
     document.documentElement.lang = lang;
     document.title = de ? TITLE_DE : titleEN;
     langButtons.forEach(b => {
