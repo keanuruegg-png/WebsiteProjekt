@@ -14,7 +14,7 @@ window.KII_PRESETS = {
       checkout: 'https://kiiframes.lemonsqueezy.com/checkout/buy/683c1ee0-0c24-423d-ae34-a7c18ade47b0' // Lemon-Squeezy-Link (https://...). Leer = "Coming soon" / "Bald da"
     },
     football: {
-      name: 'Football Presets',
+      name: 'Floodlight Presets',
       price: 29.90,
       checkout: 'https://kiiframes.lemonsqueezy.com/checkout/buy/02084c9f-2fcd-4712-b14a-61f2d71b6d4f',
       /* Sobald bei einem Preset raw UND edit eingetragen sind, erscheint statt
