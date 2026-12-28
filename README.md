@@ -1,11 +1,13 @@
 # KIIFRAMES — Website
 
-Sportfotografie, Poster-Design und Football Presets aus Basel.
+Sportfotografie, Poster-Design und Lightroom-Presets aus Basel.
 
 ## Was ist drin?
 
 - `index.html` — Portfolio-Startseite (Hero, Über mich, Galerie), ohne Preise und Verkauf
-- `services.html` — Angebote, Presets und Kontaktformular (keine akkreditierten Matchbilder verwenden)
+- `services.html` — Angebote und Kontaktformular (keine akkreditierten Matchbilder verwenden)
+- `presets.html` — Daylight Pack und Football Presets (nur Bilder aus `images/presets/`, nie akkreditierte Matchbilder)
+- `presets-config.js` — Name, Preis, Checkout-Link pro Pack und die Rabattaktion
 - `press.html` — redaktionelles Presse-Archiv
 - `styles.css` — Design, Farben, Glass-/Blur-Hover-Effekte
 - `script.js` — Modals, Lightbox, Navbar, Mobile-Menü, Kontaktformular
