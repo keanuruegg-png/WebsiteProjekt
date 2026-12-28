@@ -4,8 +4,12 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ---------- Old links (e.g. in social bios) to sections now on services.html ---------- */
-  if (['#leistungen', '#presets', '#kontakt'].includes(location.hash) && !document.querySelector(location.hash)) {
+  /* ---------- Old links (e.g. in social bios) to sections that moved ---------- */
+  if (location.hash === '#presets') {
+    location.replace('presets.html');
+    return;
+  }
+  if (['#leistungen', '#kontakt'].includes(location.hash) && !document.querySelector(location.hash)) {
     location.replace('services.html' + location.hash);
     return;
   }
@@ -18,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     nav_portfolio: 'Portfolio',
     nav_about: 'Über mich',
     nav_services: 'Angebote',
-    nav_presets: 'Football Presets',
+    nav_presets: 'Presets',
     nav_gallery: 'Galerie',
     nav_contact: 'Kontakt',
     hero_eyebrow: 'Basel · Sportfotografie &amp; Design',
@@ -27,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     hero_btn1: 'Leistungen ansehen',
     hero_btn2: 'Football Presets · CHF 29.90',
     m_football: 'FUSSBALL',
-    offer_title: 'Angebote &amp; Presets',
+    offer_title: 'Angebote',
     offer_text: 'Fotografie, Design und Video für dein Team, dein Gym oder dein Event.',
     svc_eyebrow: '01 Leistungen',
     svc_title: 'Was ich für dich festhalte',
@@ -45,8 +49,28 @@ document.addEventListener('DOMContentLoaded', () => {
     about_logo1: 'Fussball',
     about_logo2: 'Kampfsport',
     about_logo3: 'Poster Design',
-    pre_eyebrow: '02 Lightroom Presets',
-    pre_title: 'Football<br>Presets',
+    pt_eyebrow: '02 Presets',
+    pt_title: 'Bearbeitest du selbst?',
+    pt_text: 'Meine Lightroom-Presets für Fussball haben jetzt eine eigene Seite.',
+    btn_presets: 'Presets ansehen',
+    day_home_eyebrow: '02 Presets',
+    day_home_text: '4 Lightroom-Presets für Fussballfotos bei Tageslicht.',
+    day_eyebrow: 'Lightroom-Presets',
+    day_text: '4 Lightroom-Presets für Fussballfotos bei Tageslicht. Kräftiges Grün, tiefes Smaragd, kühles Blau und warmes Schwarzweiss. Gemacht für Spiele am Tag.',
+    day_btn: 'Daylight Pack holen',
+    day_f1: 'Für Lightroom auf Desktop &amp; Mobile',
+    buy_soon: 'Bald da',
+    cmp_eyebrow: '01 Die vier Presets',
+    cmp_title: 'Vorher und nachher',
+    ba_label: 'Raw und Edit vergleichen',
+    ba_fresh_cut: 'Kräftiges Grün, warm und natürlich.',
+    ba_deep_pitch: 'Sattes Smaragdgrün, tiefes Schwarz.',
+    ba_overcast: 'Kühle Blautöne für graue Tage.',
+    ba_chalk: 'Warmes Schwarzweiss mit Filmkorn.',
+    sw_title: 'Farbprofile',
+    promo_copy: 'Code kopieren',
+    pre_eyebrow: '02 Flutlicht',
+    pre_secure: 'Sicherer Checkout mit Kartenzahlung über Lemon Squeezy.',
     pre_desc: 'Die vier Farbprofile, die ich selbst bei jedem Spieltag einsetze, abgestimmt auf Flutlicht und dunklere Lichtverhältnisse. Satte Grüntöne für den Rasen, sauberes, kontrastreiches Flutlicht, true-to-life Trikotfarben. Einmal kaufen, für immer dein eigener Look, egal ob Smartphone-Klick oder Vollformat.',
     pre_f1: '4 Lightroom-Presets (Desktop &amp; Mobile)',
     pre_f2: 'Für Flutlicht &amp; dunklere Lichtverhältnisse',
@@ -54,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
     pre_f4: 'Anleitung zur Installation inklusive',
     pre_note: 'Einmalig · Sofort-Download',
     pre_btn: 'Jetzt sichern',
-    gal_eyebrow: '02 Galerie',
+    gal_eyebrow: '03 Galerie',
     gal_title: 'Ausgewählte Aufnahmen',
     gal_f_all: 'Alle',
     gal_f_football: 'Fussball',
@@ -66,7 +90,6 @@ document.addEventListener('DOMContentLoaded', () => {
     form_topic: "Worum geht's?",
     form_msg: 'Nachricht',
     btn_send: 'Anfrage senden',
-    btn_order: 'Zum Checkout',
     form_hint: 'Öffnet dein E-Mail-Programm mit vorausgefüllter Nachricht. Lieber direkt? <a href="mailto:info@kiiframes.ch">info@kiiframes.ch</a>',
     form_fb_text: 'Kein Mailprogramm geöffnet? Kopier deine Angaben und schick sie über ein beliebiges Konto (Gmail, Outlook …):',
     form_fb_email: 'info@kiiframes.ch kopieren',
@@ -75,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
     opt2: 'MMA Fotografie',
     opt3: 'Poster Design',
     opt4: 'Video',
-    opt5: 'Football Presets',
+    opt5: 'Presets',
     opt6: 'Etwas anderes',
     footer_copy: '© 2026 KIIFRAMES · Basel, Schweiz',
     footer_press: 'Presse / Editorial',
@@ -107,12 +130,251 @@ document.addEventListener('DOMContentLoaded', () => {
     mv_text: 'Jeder Video-Auftrag ist anders, Aufwand, Schnitt und Lieferformat hängen stark vom Projekt ab. Schreib mir kurz, was du dir vorstellst, dann erhältst du eine passende Offerte.',
     mv_li1: 'Highlight-Clips, Aftermovies oder Social-Content',
     mv_li2: 'Preis nach Aufwand, Länge und Schnittumfang',
-    mv_li3: 'Unverbindliche Erstanfrage per Mail',
-    mp_h3: 'Presets sichern',
-    mp_text: 'Weiter zum sicheren Checkout (Kartenzahlung über Lemon Squeezy). Sobald deine Zahlung durch ist, kannst du alle 4 Football Presets samt Installations-Guide sofort herunterladen.'
+    mv_li3: 'Unverbindliche Erstanfrage per Mail'
   };
 
+  /* German versions of alt texts and aria-labels, keyed by the English text */
+  const ATTR_DE = {
+    'KIIFRAMES behind the camera': 'KIIFRAMES hinter der Kamera',
+    'SMMAC MMA event video': 'Video vom MMA-Event SMMAC',
+    'Release party video': 'Video der Release-Party',
+    'Goal celebration at an international match': 'Torjubel an einem Länderspiel',
+    'Team photo before an international match': 'Teamfoto vor einem Länderspiel',
+    'MMA face-off': 'MMA Face-off',
+    'MMA fighters grappling in the cage': 'MMA-Kämpfer am Boden im Käfig',
+    'Running duel in club football': 'Laufduell im Clubfussball',
+    'MMA victory pose': 'Siegerpose im MMA',
+    'Duel for the ball in club football': 'Zweikampf um den Ball im Clubfussball',
+    'MMA kick': 'MMA-Kick',
+    'Player reacting at an international match': 'Emotion eines Spielers an einem Länderspiel',
+    'MMA submission': 'Aufgabegriff im MMA',
+    'Player walking towards the stand': 'Spieler auf dem Weg zur Tribüne',
+    'FirstChoiceGym fighters poster': 'Poster der FirstChoiceGym Fighters',
+    'MMA fighter walkout in smoke': 'Einlauf eines MMA-Kämpfers im Rauch',
+    'MMA fighter crouching': 'MMA-Kämpfer in der Hocke',
+    'MMA walkout with flare': 'MMA-Einlauf im Gegenlicht',
+    'MMA fighter portrait design': 'Poster mit MMA-Kämpfern',
+    'MMA black and white portrait': 'MMA-Portrait in Schwarzweiss',
+    'MMA stare-down': 'MMA Staredown',
+    'Amateur footballer striking the ball on a training pitch': 'Amateurfussballer beim Schuss auf dem Trainingsplatz',
+    'MMA photography': 'MMA Fotografie',
+    'Poster design with four fighters': 'Poster Design mit vier Kämpfern',
+    'Video production': 'Videoproduktion',
+    'Daylight Pack ticket with the four presets Fresh Cut, Deep Pitch, Overcast and Chalk': 'Ticket des Daylight Packs mit den vier Presets Fresh Cut, Deep Pitch, Overcast und Chalk',
+    'Amateur footballer striking the ball, unedited raw photo': 'Amateurfussballer beim Schuss, unbearbeitetes Foto',
+    'Amateur footballer striking the ball, edited with Fresh Cut': 'Amateurfussballer beim Schuss, bearbeitet mit Fresh Cut',
+    'Two amateur players talking on the pitch, unedited raw photo': 'Zwei Amateurspieler im Gespräch auf dem Platz, unbearbeitetes Foto',
+    'Two amateur players talking on the pitch, edited with Deep Pitch': 'Zwei Amateurspieler im Gespräch auf dem Platz, bearbeitet mit Deep Pitch',
+    'Two amateur players fighting for the ball, unedited raw photo': 'Zwei Amateurspieler im Zweikampf, unbearbeitetes Foto',
+    'Two amateur players fighting for the ball, edited with Overcast': 'Zwei Amateurspieler im Zweikampf, bearbeitet mit Overcast',
+    'Two amateur players sprinting side by side, unedited raw photo': 'Zwei Amateurspieler im Sprint, unbearbeitetes Foto',
+    'Two amateur players sprinting side by side, edited with Chalk': 'Zwei Amateurspieler im Sprint, bearbeitet mit Chalk',
+    'Unedited raw photo': 'Unbearbeitetes Foto',
+    'Edited photo': 'Bearbeitetes Foto',
+    'Enlarge image': 'Bild vergrössern',
+    'Play SMMAC video': 'Video vom SMMAC abspielen',
+    'Play release party video': 'Video der Release-Party abspielen',
+    'Filter gallery by sport': 'Galerie nach Sportart filtern',
+    'Image viewer': 'Bildansicht',
+    'Previous image': 'Vorheriges Bild',
+    'Next image': 'Nächstes Bild',
+    'Close': 'Schliessen',
+    'Back to top': 'Nach oben',
+    'KIIFRAMES home': 'KIIFRAMES Startseite',
+    'Main navigation': 'Hauptnavigation',
+    'Mobile navigation': 'Mobile Navigation',
+    'Legal': 'Rechtliches'
+  };
+
+  /* ---------- Presets: name, price, checkout and promo from presets-config.js ----------
+     Runs before the i18n setup below, so generated texts are translated too. */
+  const PRESETS = window.KII_PRESETS || { packs: {}, promo: {} };
+  const canBuy = pack => !!pack && /^https:\/\//.test(pack.checkout || '');
+  const priceText = pack => 'CHF ' + Number(pack.price).toFixed(2);
+  const ARROW = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function make(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+  function translated(tag, key, text, className) {
+    const node = make(tag, className, text);
+    node.setAttribute('data-i18n', key);
+    return node;
+  }
+
+  document.querySelectorAll('[data-pack-name]').forEach(node => {
+    const pack = PRESETS.packs[node.dataset.packName];
+    if (pack) node.textContent = pack.name;
+  });
+  document.querySelectorAll('[data-pack-price]').forEach(node => {
+    const pack = PRESETS.packs[node.dataset.packPrice];
+    if (pack) node.textContent = priceText(pack);
+  });
+  document.querySelectorAll('[data-buy]').forEach(slot => {
+    const pack = PRESETS.packs[slot.dataset.buy];
+    if (!pack) return;
+    let btn;
+    if (canBuy(pack)) {
+      btn = make('a', 'btn btn-primary btn-large');
+      btn.href = pack.checkout;
+      btn.append(translated('span', slot.dataset.buyKey, slot.textContent.trim()));
+      btn.insertAdjacentHTML('beforeend', ARROW);
+    } else {
+      btn = make('button', 'btn btn-primary btn-large');
+      btn.type = 'button';
+      btn.disabled = true;
+      btn.append(translated('span', 'buy_soon', 'Coming soon'));
+    }
+    slot.replaceChildren(btn);
+    slot.classList.add('is-ready');
+  });
+
+  /* Football pack: a preset with an image pair becomes a slider, the others stay swatches */
+  const swatchBox = document.querySelector('[data-swatches="football"]');
+  const pairGrid = document.querySelector('[data-pairs="football"]');
+  if (swatchBox && pairGrid && PRESETS.packs.football) {
+    const list = swatchBox.querySelector('.swatch-list');
+    list.replaceChildren();
+    PRESETS.packs.football.presets.forEach(preset => {
+      if (preset.raw && preset.edit) {
+        const fig = make('figure', 'ba');
+        fig.dataset.ba = '';
+        const stage = make('div', 'ba-stage');
+        [['raw', 'Raw', 'Unedited raw photo'], ['edit', 'Edit', 'Edited photo']].forEach(([side, tag, alt]) => {
+          const box = make('div', 'ba-side ba-' + side);
+          const img = make('img');
+          img.loading = 'lazy';
+          img.width = 1080;
+          img.height = 1350;
+          img.alt = alt;
+          img.src = preset[side];
+          const label = make('span', 'ba-tag', tag);
+          label.setAttribute('aria-hidden', 'true');
+          box.append(img, label);
+          stage.append(box);
+        });
+        const caption = make('figcaption');
+        caption.append(make('h3', 'ba-name', preset.name));
+        fig.append(stage, caption);
+        pairGrid.append(fig);
+        pairGrid.hidden = false;
+      } else {
+        const li = make('li');
+        const chip = make('span', 'swatch swatch--' + preset.swatch);
+        chip.setAttribute('aria-hidden', 'true');
+        li.append(chip, preset.name);
+        list.append(li);
+      }
+    });
+    swatchBox.hidden = !list.children.length;
+  }
+
+  /* Before/after slider. A visually hidden range input holds the value (keyboard,
+     screen readers); mouse and finger drag anywhere on the photo. `touch-action:
+     pan-y` leaves vertical swipes to the page. */
+  document.querySelectorAll('[data-ba]').forEach((fig, i) => {
+    const stage = fig.querySelector('.ba-stage');
+    const range = make('input', 'ba-range');
+    range.type = 'range';
+    range.min = 0;
+    range.max = 100;
+    range.value = 50;
+    range.id = 'ba-range-' + i;
+    const label = make('label', 'visually-hidden');
+    label.htmlFor = range.id;
+    label.append(translated('span', 'ba_label', 'Compare Raw and Edit'), ': ' + fig.querySelector('.ba-name').textContent);
+    const handle = make('span', 'ba-handle');
+    handle.setAttribute('aria-hidden', 'true');
+    const update = () => {
+      stage.style.setProperty('--pos', range.value + '%');
+      range.setAttribute('aria-valuetext', 'Raw ' + range.value + '%, Edit ' + (100 - range.value) + '%');
+    };
+    stage.prepend(label, range);
+    stage.append(handle);
+    range.addEventListener('input', update);
+    update();
+    fig.classList.add('is-ready');
+    stage.querySelectorAll('img').forEach(img => { img.draggable = false; });
+
+    let dragging = false;
+    const moveTo = (e) => {
+      const box = stage.getBoundingClientRect();
+      range.value = Math.round((e.clientX - box.left) / box.width * 100);
+      update();
+    };
+    stage.addEventListener('pointerdown', (e) => {
+      if (e.button) return;
+      dragging = true;
+      stage.setPointerCapture(e.pointerId);
+      // A finger may be about to scroll, so touch only reacts once it moves sideways
+      if (e.pointerType === 'mouse') { moveTo(e); range.focus({ preventScroll: true }); e.preventDefault(); }
+    });
+    stage.addEventListener('pointermove', (e) => { if (dragging) moveTo(e); });
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => stage.addEventListener(type, () => { dragging = false; }));
+  });
+
+  /* Promo: off by default, gone automatically after the end date (Swiss time) */
+  const promo = PRESETS.promo || {};
+  const promoPack = PRESETS.packs[promo.pack];
+  const promoSlots = document.querySelectorAll('[data-promo]');
+  const isDay = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '');
+  function promoIsLive() {
+    if (promo.active !== true || !promo.discount || !promo.code || !isDay(promo.start) || !isDay(promo.end) || !canBuy(promoPack)) return false;
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    return today >= promo.start && today <= promo.end;
+  }
+  if (promoSlots.length && promoIsLive()) {
+    const day = (locale, month) => new Intl.DateTimeFormat(locale, { timeZone: 'UTC', day: 'numeric', month: month, year: 'numeric' }).format(new Date(promo.end + 'T12:00:00Z'));
+    const safe = text => make('i', '', text).innerHTML;
+    TRANSLATIONS_DE.promo_text = safe(promo.discount + ' Rabatt auf ' + promoPack.name + ', gültig bis ' + day('de-CH', 'numeric'));
+    promoSlots.forEach(slot => {
+      const copy = make('button', 'promo-copy');
+      copy.type = 'button';
+      copy.dataset.copy = promo.code;
+      const copyLabel = translated('span', 'promo_copy', 'Copy code');
+      copyLabel.setAttribute('data-copy-label', '');
+      copy.append(copyLabel);
+      slot.append(
+        translated('span', 'promo_text', promo.discount + ' off ' + promoPack.name + ', valid until ' + day('en-GB', 'long')),
+        make('strong', 'promo-code', promo.code),
+        copy
+      );
+      slot.hidden = false;
+    });
+    setInterval(() => { if (!promoIsLive()) promoSlots.forEach(slot => { slot.hidden = true; }); }, 30000);
+  }
+
+  /* Product data for search engines. The offer is only added once a pack can be bought. */
+  if (document.querySelector('[data-buy]')) {
+    const site = 'https://kiiframes.ch/';
+    const product = (pack, description, image) => {
+      const data = { '@type': 'Product', name: pack.name, description: description, brand: { '@type': 'Brand', name: 'KIIFRAMES' } };
+      if (image) data.image = site + image;
+      if (canBuy(pack)) data.offers = { '@type': 'Offer', price: Number(pack.price).toFixed(2), priceCurrency: 'CHF', availability: 'https://schema.org/InStock', url: site + 'presets.html' };
+      return data;
+    };
+    const textOf = key => document.querySelector('[data-i18n="' + key + '"]').textContent.trim().replace(/\s+/g, ' ');
+    const json = make('script');
+    json.type = 'application/ld+json';
+    json.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        product(PRESETS.packs.daylight, textOf('day_text'), 'images/presets/daylight/daylight-ticket.webp'),
+        product(PRESETS.packs.football, textOf('pre_desc'))
+      ]
+    });
+    document.head.append(json);
+  }
+
   const i18nEls = document.querySelectorAll('[data-i18n]');
+  const attrEls = [];
+  document.querySelectorAll('[alt], [aria-label]').forEach(el => ['alt', 'aria-label'].forEach(attr => {
+    const en = el.getAttribute(attr);
+    if (ATTR_DE[en]) attrEls.push({ el, attr, en });
+  }));
   const originalEN = new Map();
   i18nEls.forEach(el => originalEN.set(el, el.innerHTML));
   const titleEN = document.title;
@@ -125,7 +387,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const key = el.getAttribute('data-i18n');
       el.innerHTML = de ? (TRANSLATIONS_DE[key] != null ? TRANSLATIONS_DE[key] : originalEN.get(el)) : originalEN.get(el);
     });
+    attrEls.forEach(({ el, attr, en }) => el.setAttribute(attr, de ? ATTR_DE[en] : en));
     document.documentElement.lang = lang;
+    labelBurger();
     document.title = de ? titleDE : titleEN;
     langButtons.forEach(b => {
       const active = b.dataset.lang === lang;
@@ -133,6 +397,13 @@ document.addEventListener('DOMContentLoaded', () => {
       b.setAttribute('aria-pressed', String(active));
     });
     try { localStorage.setItem('kii-lang', lang); } catch (e) {}
+  }
+
+  function labelBurger() {
+    const btn = document.getElementById('navBurger');
+    const open = btn.classList.contains('open');
+    const de = document.documentElement.lang === 'de';
+    btn.setAttribute('aria-label', de ? (open ? 'Menü schliessen' : 'Menü öffnen') : (open ? 'Close menu' : 'Open menu'));
   }
 
   let initialLang = 'en';
@@ -172,7 +443,7 @@ document.addEventListener('DOMContentLoaded', () => {
     burger.classList.toggle('open', open);
     mobileMenu.classList.toggle('open', open);
     burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Menü schliessen' : 'Menü öffnen');
+    labelBurger();
     document.body.style.overflow = open ? 'hidden' : '';
   }
   burger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
@@ -224,20 +495,10 @@ document.addEventListener('DOMContentLoaded', () => {
     modal.querySelectorAll('[data-close]').forEach(btn => btn.addEventListener('click', () => closeModal(modal)));
   });
 
-  /* ---------- Football Presets buy button -> modal ---------- */
-  const buyBtn = document.getElementById('buyPresetsBtn');
-  if (buyBtn) {
-    buyBtn.addEventListener('click', () => {
-      lastFocusedTrigger = buyBtn;
-      openModal('modal-presets-buy');
-    });
-  }
-
-  /* ---------- Lightbox (gallery + presets) ---------- */
+  /* ---------- Lightbox (gallery) ---------- */
   const galleryItems = Array.from(document.querySelectorAll('[data-lightbox-index]'));
   const galleryTiles = Array.from(document.querySelectorAll('.gallery-grid .gallery-item'));
   const galleryVideoItems = Array.from(document.querySelectorAll('.gallery-item-video'));
-  const presetItems = Array.from(document.querySelectorAll('[data-preset-lightbox-index]'));
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxVideo = document.getElementById('lightboxVideo');
@@ -320,22 +581,21 @@ document.addEventListener('DOMContentLoaded', () => {
       if (show) { item.style.opacity = '1'; item.style.transform = 'none'; }
     });
   }));
-  presetItems.forEach((item, idx) => item.addEventListener('click', () => {
-    lastGalleryTrigger = item;
-    openLightbox(idx, presetItems);
-  }));
 
-  document.querySelector('[data-lightbox-close]').addEventListener('click', closeLightbox);
-  document.querySelector('[data-lightbox-prev]').addEventListener('click', () => showLightboxImage(currentLightboxIndex - 1));
-  document.querySelector('[data-lightbox-next]').addEventListener('click', () => showLightboxImage(currentLightboxIndex + 1));
-  lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox || e.target.classList.contains('lightbox-blur-bg')) closeLightbox();
-  });
+  // Only the portfolio page has a lightbox
+  if (lightbox) {
+    document.querySelector('[data-lightbox-close]').addEventListener('click', closeLightbox);
+    document.querySelector('[data-lightbox-prev]').addEventListener('click', () => showLightboxImage(currentLightboxIndex - 1));
+    document.querySelector('[data-lightbox-next]').addEventListener('click', () => showLightboxImage(currentLightboxIndex + 1));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox || e.target.classList.contains('lightbox-blur-bg')) closeLightbox();
+    });
+  }
 
   /* ---------- Unified keyboard handling ---------- */
   document.addEventListener('keydown', (e) => {
     // Lightbox takes priority (highest layer)
-    if (lightbox.classList.contains('open')) {
+    if (lightbox && lightbox.classList.contains('open')) {
       const videoMode = !lightboxVideo.classList.contains('is-hidden');
       if (e.key === 'Escape') closeLightbox();
       else if (e.key === 'ArrowLeft' && !videoMode) showLightboxImage(currentLightboxIndex - 1);
