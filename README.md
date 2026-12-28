@@ -32,8 +32,6 @@ Sobald du deine echte Domain hast, dort anpassen.
 **Texte/Preise:** Alles steht direkt lesbar in `index.html` — Text ändern, speichern, fertig.
 
 **Presets-Checkout:** Die Kaufbuttons auf `presets.html` führen direkt zu Lemon Squeezy. Links, Namen und Preise stehen in `presets-config.js`.
-Sobald du einen Anbieter hast (Gumroad, Lemon Squeezy, Stripe Payment Links), ersetzt du im
-Modal `modal-presets-buy` den Mail-Link durch den Checkout-Link.
 
 ## Hosting (kostenlos)
 
