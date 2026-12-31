@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
     cmp_eyebrow: '01 Die vier Presets',
     cmp_title: 'Vorher und nachher',
     ba_label: 'Raw und Edit vergleichen',
-    ba_fresh_cut: 'Kräftiges Grün, warm und natürlich.',
+    ba_fresh_cut: 'Frisches Grün mit warmen roten Tiefen.',
     ba_deep_pitch: 'Sattes Smaragdgrün, tiefes Schwarz.',
     ba_overcast: 'Kühle Blautöne für graue Tage.',
     ba_chalk: 'Warmes Schwarzweiss mit Filmkorn.',
